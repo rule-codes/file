@@ -1,8 +1,31 @@
 # file
 
-Use this package when you need a value that names one file by its path, to pass around, compare or use as a key, without touching the file system. Start from `File`. To read, write, list, copy, move or delete files, use file-system, which extends `File` with those operations. If you only need path values, use path.
+File: a file on disk as one value, with its reads and writes
 
-## Laws
+Class: atom.
 
-- A `File` is its path and nothing more. Making one opens, reads and checks nothing: the file need not exist.
-- `File.Path` is `Path` from path. Two files are equal, and hash equally, exactly when their paths are equal, so the rules of `Path`'s equality hold: code units are compared, with no normalization, case folding or separator folding.
+Licence: AGPL 3.0 only, or the [commercial licence](https://rule.codes/licence), from €1,000 a year.
+
+## Install
+
+- `.package(url: "https://github.com/rule-codes/file", branch: "main")`
+- `.product(name: "File", package: "file")`
+
+## Products
+
+- `File` (library)
+
+## Platforms
+
+- macOS 27
+- iOS 27
+- tvOS 27
+- watchOS 27
+- visionOS 27
+
+## Interface
+
+### File
+
+- `File` (struct)
+- `File.Path` (typealias)
