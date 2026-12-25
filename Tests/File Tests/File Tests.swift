@@ -94,9 +94,9 @@ extension `File Tests`.Test.Unit {
 extension `File Tests`.Test.Unit {
     @Test
     func `A file prints its path, and quotes and escapes it for debugging`() {
-        let file = File("/tmp/a \"b\".txt")
-        #expect("\(file)" == #"/tmp/a "b".txt"#)
-        #expect(String(reflecting: file) == #"File("/tmp/a \"b\".txt")"#)
+        let file = File("a \"b\".txt")
+        #expect("\(file)" == #"a "b".txt"#)
+        #expect(String(reflecting: file) == #"File("a \"b\".txt")"#)
     }
 }
 
