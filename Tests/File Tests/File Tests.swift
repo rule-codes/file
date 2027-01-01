@@ -10,7 +10,7 @@ extension `File Tests` {
         @Suite struct Unit {}
         @Suite struct `Edge Case` {}
         @Suite struct Integration {}
-        @Suite(.serialized) struct Performance {}
+        @Suite struct Performance {}
     }
 }
 
